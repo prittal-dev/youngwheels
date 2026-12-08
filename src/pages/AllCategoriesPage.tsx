@@ -77,7 +77,7 @@ export const ALL_CATEGORY_CARDS: CategoryCardItem[] = [
     textClass: 'text-slate-900',
     doodleType: 'scribble',
     image: '/assets/Tricycles/NexRide Tricycle/nexride-orange.jpg',
-    modelCountText: '11 Models Available'
+    modelCountText: '12 Models Available'
   },
   {
     id: 'potty-trainers',

@@ -1388,8 +1388,45 @@ export const PRODUCTS: Product[] = [
   },
 
   // =========================================================================
-  // CATEGORY 5: TRICYCLES (11 Products)
+  // CATEGORY 5: TRICYCLES (12 Products)
   // =========================================================================
+  {
+    id: 'street-rider-bike',
+    name: 'Street Rider Bike',
+    category: 'tricycles',
+    tagline: 'Sporty Motorcycle Styling with Big Wheels & Supportive Backrest',
+    description: 'Styled like a rugged street motorcycle! Features bold Street Rider graphics, a wide front headlight console, oversized sporty wheels, non-slip pedals, and a supportive backrest for stable and exciting rides.',
+    ageRange: '2 to 6 Years',
+    weightCapacity: 'Up to 25 kg',
+    material: 'High-Impact Non-Toxic ABS Plastic',
+    features: ['Comfortable seat with high backrest', 'Big sturdy sporty wheels', 'Easy-grip wide handlebars', 'Anti-slip pedal grips', 'Bold Street Rider graphics & headlight styling'],
+    colors: [
+      {
+        name: 'Orange',
+        hex: '#F97316',
+        image: '/assets/Tricycles/Street Rider Bike/WhatsApp Image 2026-12-08 at 16.10.53.jpeg'
+      },
+      {
+        name: 'Blue',
+        hex: '#3B82F6',
+        image: '/assets/Tricycles/Street Rider Bike/WhatsApp Image 2026-12-08 at 16.10.55.jpeg'
+      },
+      {
+        name: 'Pink',
+        hex: '#EC4899',
+        image: '/assets/Tricycles/Street Rider Bike/WhatsApp Image 2026-12-08 at 16.10.56.jpeg'
+      },
+      {
+        name: 'White',
+        hex: '#F8FAFC',
+        image: '/assets/Tricycles/Street Rider Bike/WhatsApp Image 2026-12-08 at 16.10.58.jpeg'
+      }
+    ],
+    isNewArrival: true,
+    modelCode: 'YW-TC-12',
+    image: '/assets/Tricycles/Street Rider Bike/WhatsApp Image 2026-12-08 at 16.10.53.jpeg',
+    highlights: ['Street Motorcycle Style', 'Big Sporty Wheels', 'Supportive Backrest']
+  },
   {
     id: 'nexride-tricycle',
     name: 'NexRide Classic Tricycle',

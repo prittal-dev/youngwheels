@@ -32,9 +32,9 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({
     }
   };
 
-  // Pagination State (10 items per page)
+  // Pagination State (12 items per page)
   const [currentPage, setCurrentPage] = useState(1);
-  const ITEMS_PER_PAGE = 10;
+  const ITEMS_PER_PAGE = 12;
 
   // FAQ State & 5 Category-Specific Questions
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);

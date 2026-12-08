@@ -37,9 +37,9 @@ export const FeaturedProducts: React.FC<FeaturedProductsProps> = ({
   const [selectedColors, setSelectedColors] = useState<Record<string, string>>({});
   const [addedNotice, setAddedNotice] = useState<string | null>(null);
 
-  // Pagination State (8 items per page)
+  // Pagination State (12 items per page)
   const [currentPage, setCurrentPage] = useState(1);
-  const ITEMS_PER_PAGE = 8;
+  const ITEMS_PER_PAGE = 12;
 
   useEffect(() => {
     setCurrentPage(1);
